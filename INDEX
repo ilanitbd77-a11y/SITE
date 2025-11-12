@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>אילנית יוסף | הפקת אירועים עסקיים — צעיר, אלגנטי וחם</title>
+  <meta name="description" content="הפקת אירועים עסקיים לחברות וארגונים קטנים ובינוניים: הרמות כוסית, נופשי חברה, ימי עיון ואירועי חברה — ליווי מלא מא׳ עד ת׳ עם יחס אישי, עיצוב קונספטואלי ושקט נפשי." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+  <meta property="og:title" content="אילנית יוסף | הפקת אירועים עסקיים" />
+  <meta property="og:description" content="חוויית אירוע עסקי מדויקת, מעוצבת וחמה — מא׳ עד ת׳, עם שקט נפשי מלא." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="he_IL" />
+  <meta name="theme-color" content="#0B2545" />
+  <style>
+    :root{
+      /* פלטה צעירה-אלגנטית-עסקית-חמה */
+      --ink:#0B2545;         /* כחול עמוק עסקי */
+      --sky:#3A86FF;         /* כחול צעיר מודרני */
+      --peach:#FF7F51;       /* קורל חם */
+      --sand:#F6F1EA;        /* רקע חמים */
+      --slate:#6B7280;       /* טקסט משני */
+      --white:#ffffff;
+      --success:#00A67E;
+      --radius:16px;
+      --shadow:0 10px 30px rgba(11,37,69,.1);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;font-family:Heebo,system-ui,-apple-system,Segoe UI,Roboto,Arial,"Noto Sans",sans-serif;background:var(--sand);color:var(--ink);}
+    a{color:var(--sky);text-decoration:none}
+    .container{width:min(1150px,92vw);margin-inline:auto}
+
+    /* Header */
+    header{position:sticky;top:0;background:rgba(246,241,234,.8);backdrop-filter:blur(8px);z-index:10;border-bottom:1px solid #eee}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{display:flex;gap:10px;align-items:center}
+    .logo{width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,var(--sky),var(--peach));box-shadow:var(--shadow)}
+    .brand h1{font-size:20px;margin:0;font-weight:800;letter-spacing:.2px}
+    nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}
+    nav a{font-weight:500;color:var(--ink)}
+    .cta{display:inline-flex;gap:10px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:999px;font-weight:700;border:1px solid transparent;transition:.2s;}
+    .btn-primary{background:var(--ink);color:var(--white)}
+    .btn-primary:hover{transform:translateY(-1px)}
+    .btn-outline{border-color:var(--ink);color:var(--ink);background:transparent}
+    .btn-outline:hover{background:var(--ink);color:var(--white)}
+
+    /* Hero */
+    .hero{padding:72px 0 36px}
+    .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+    .eyebrow{display:inline-block;background:linear-gradient(90deg,var(--sky),var(--peach));color:var(--white);padding:8px 12px;border-radius:999px;font-weight:700;font-size:14px}
+    .title{font-size:clamp(28px,3.5vw,44px);line-height:1.15;margin:14px 0 12px;font-weight:800}
+    .subtitle{font-size:18px;color:var(--slate);margin:0 0 22px}
+    .hero-card{background:var(--white);padding:22px;border-radius:var(--radius);box-shadow:var(--shadow);}
+    .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+    .chip{background:#fff;border:1px solid #eee;border-radius:999px;padding:8px 12px;font-weight:600;color:#333}
+
+    /* Highlights */
+    .highlights{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:22px}
+    .hi{background:var(--white);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow)}
+    .hi h4{margin:0 0 6px;font-size:16px}
+    .hi p{margin:0;color:var(--slate);font-size:14px}
+
+    /* Sections */
+    section{padding:64px 0}
+    .sec-title{font-size:28px;margin:0 0 22px}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .card{background:var(--white);padding:22px;border-radius:var(--radius);box-shadow:var(--shadow)}
+    .card h3{margin:0 0 8px}
+    .muted{color:var(--slate)}
+
+    /* Process */
+    .process{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    .step{background:var(--white);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow);position:relative}
+    .num{position:absolute;inset-inline-start:14px;inset-block-start:14px;width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--sky),var(--peach));color:#fff;font-weight:800;display:grid;place-items:center}
+    .step h4{margin:34px 0 6px}
+
+    /* Testimonials */
+    .testi{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    blockquote{margin:0}
+    blockquote p{margin:6px 0 0;color:var(--slate)}
+
+    /* Form */
+    .form-wrap{background:linear-gradient(180deg,rgba(58,134,255,.08),rgba(255,127,81,.08));padding:36px;border-radius:calc(var(--radius) + 6px);box-shadow:var(--shadow)}
+    form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    label{font-weight:700;font-size:14px}
+    input,select,textarea{width:100%;padding:12px 14px;border:1px solid #ddd;border-radius:12px;background:#fff;font-size:16px}
+    textarea{min-height:110px;grid-column:1/-1}
+    .actions{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+    .hint{font-size:13px;color:var(--slate)}
+
+    /* Footer */
+    footer{padding:40px 0 60px;border-top:1px solid #eee;color:var(--slate)}
+
+    /* Responsive */
+    @media (max-width:980px){
+      .hero-grid{grid-template-columns:1fr}
+      .highlights{grid-template-columns:repeat(2,1fr)}
+      .grid-3,.process,.testi{grid-template-columns:1fr}
+      form{grid-template-columns:1fr}
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Organization",
+    "name":"אילנית יוסף | הפקת אירועים עסקיים",
+    "url":"https://example.com",
+    "logo":"https://example.com/logo.png",
+    "sameAs":["https://www.instagram.com/","https://www.facebook.com/"],
+    "description":"הפקת אירועים עסקיים מותאמים אישית — ליווי מלא מא׳ עד ת׳, יחס אישי, עיצוב קונספטואלי ושקט נפשי."
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <h1>אילנית יוסף · הפקת אירועים עסקיים</h1>
+      </div>
+      <nav aria-label="ראשי">
+        <ul>
+          <li><a href="#services">שירותים</a></li>
+          <li><a href="#process">איך זה עובד</a></li>
+          <li><a href="#testimonials">לקוחות מספרים</a></li>
+          <li><a href="#contact">דברו איתי</a></li>
+        </ul>
+      </nav>
+      <div class="cta">
+        <a class="btn btn-outline" href="#contact">השאירו פרטים</a>
+        <a class="btn btn-primary" id="whatsapp-top" href="https://wa.me/972507722075" target="_blank" rel="noopener">ווטסאפ</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">צעיר · אלגנטי · עסקי · חם</span>
+          <h2 class="title">אירוע עסקי מדויק מתחיל בהפקה שאכפת לה מכם.</h2>
+          <p class="subtitle">מנופשי חברה והרמות כוסית ועד כנסים וימי עיון — אני מנהלת את כל התהליך מא׳ עד ת׳, כדי שאתם תוכלו ליהנות מהדרך ולסמוך שהכול קורה בזמן, בדיוק ובסטייל.</p>
+          <div class="cta" style="margin-top:8px">
+            <a class="btn btn-primary" href="#contact">בואו נתחיל</a>
+            <a class="btn btn-outline" href="#services">לראות מה אני עושה</a>
+          </div>
+          <div class="chips" aria-label="התמחויות">
+            <span class="chip">הרמות כוסית</span>
+            <span class="chip">נופשי חברה</span>
+            <span class="chip">ימי גיבוש</span>
+            <span class="chip">כנסים / ימי עיון</span>
+            <span class="chip">השקות</span>
+          </div>
+        </div>
+        <div>
+          <div class="hero-card">
+            <strong>מה תקבלו:</strong>
+            <ul class="muted">
+              <li>ליווי צמוד ושקט נפשי מלא</li>
+              <li>ניהול ספקים ותיאומים מקצה לקצה</li>
+              <li>עיצוב קונספט ותוכן ייחודי לארגון</li>
+              <li>חיסכון בזמן ואנרגיה לצוות</li>
+            </ul>
+            <div class="highlights">
+              <div class="hi"><h4>יחס אישי</h4><p>פנים מוכרות לכל אורך הדרך</p></div>
+              <div class="hi"><h4>מקצועיות</h4><p>דיוק בפרטים הקטנים</p></div>
+              <div class="hi"><h4>יצירתיות</h4><p>קונספטים שמספרים סיפור</p></div>
+              <div class="hi"><h4>אמינות</h4><p>אתם נושמים — אני דואגת</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services">
+      <div class="container">
+        <h3 class="sec-title">מה אני מפיקה</h3>
+        <div class="grid-3">
+          <article class="card">
+            <h3>הרמות כוסית ואירועי חברה</h3>
+            <p class="muted">אירועי תודה, פרידה והשקה — באווירה נכונה, מדויקת וממותגת.</p>
+          </article>
+          <article class="card">
+            <h3>נופשי צוות וימי גיבוש</h3>
+            <p class="muted">חוויה שמחברת אנשים ומטעינה אנרגיות, בארץ ובמלונות נבחרים.</p>
+          </article>
+          <article class="card">
+            <h3>כנסים וימי עיון</h3>
+            <p class="muted">תוכן, לוגיסטיקה, דוברים וספקים — הכול מתוקתק עד השנייה.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section id="process">
+      <div class="container">
+        <h3 class="sec-title">איך זה עובד</h3>
+        <div class="process">
+          <div class="step">
+            <div class="num">1</div>
+            <h4>שיחת היכרות</h4>
+            <p class="muted">מגדירים יחד מטרות, קהל, אווירה ותקציב.</p>
+          </div>
+          <div class="step">
+            <div class="num">2</div>
+            <h4>קונספט ותכנון</h4>
+            <p class="muted">בונים חוויה ממותגת: תוכן, עיצוב, לו"ז ולוקיישן.</p>
+          </div>
+          <div class="step">
+            <div class="num">3</div>
+            <h4>תיאומים והפקה</h4>
+            <p class="muted">ניהול ספקים ולוגיסטיקה עד הפרט האחרון.</p>
+          </div>
+          <div class="step">
+            <div class="num">4</div>
+            <h4>יום האירוע</h4>
+            <p class="muted">אתם נהנים — אני על הסטאפ, הזמנים והקסם.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials">
+      <div class="container">
+        <h3 class="sec-title">לקוחות מספרים</h3>
+        <div class="testi">
+          <blockquote class="card">
+            <strong>“הכול היה מתוקתק.”</strong>
+            <p>אילנית חשבה על כל פרט. קיבלנו אירוע שמח, אלגנטי ושקט נפשי אמיתי.</p>
+            <p class="muted">— מנהלת משאבי אנוש, סטארט־אפ</p>
+          </blockquote>
+          <blockquote class="card">
+            <strong>“החיוך לא ירד מהפנים.”</strong>
+            <p>אירוע עם אנרגיה מדבקת ושירות אנושי חם מהדקה הראשונה.</p>
+            <p class="muted">— מנכ״ל חברת שירותים</p>
+          </blockquote>
+          <blockquote class="card">
+            <strong>“שקט נפשי זה השם השני שלה.”</strong>
+            <p>הרגשנו שיש על מי לסמוך. ממליצים בחום.</p>
+            <p class="muted">— סמנכ"לית שיווק, ארגון מקצועי</p>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA BAND -->
+    <section>
+      <div class="container card" style="display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap">
+        <div>
+          <h3 style="margin:0">מוכנים לאירוע שלא שוכחים?</h3>
+          <p class="muted" style="margin:6px 0 0">אשמח לשלוח רעיון ראשוני וקדם־תכנון ללא התחייבות.</p>
+        </div>
+        <div class="cta">
+          <a class="btn btn-primary" href="#contact">השאירו פרטים</a>
+          <a class="btn btn-outline" id="whatsapp-mid" href="https://wa.me/972507722075" target="_blank" rel="noopener">דברו איתי בוואטסאפ</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT FORM -->
+    <section id="contact">
+      <div class="container">
+        <h3 class="sec-title">דברו איתי</h3>
+        <div class="form-wrap">
+          <form id="leadForm" action="https://formspree.io/f/your-id" method="POST">
+            <div>
+              <label for="name">שם מלא</label>
+              <input id="name" name="name" placeholder="שם ושם משפחה" required>
+            </div>
+            <div>
+              <label for="phone">טלפון</label>
+              <input id="phone" name="phone" inputmode="tel" placeholder="050-0000000" required>
+            </div>
+            <div>
+              <label for="email">אימייל</label>
+              <input id="email" name="email" type="email" placeholder="name@company.com">
+            </div>
+            <div>
+              <label for="type">סוג האירוע</label>
+              <select id="type" name="event_type" required>
+                <option value="">בחרו...</option>
+                <option>הרמת כוסית</option>
+                <option>נופש חברה</option>
+                <option>יום גיבוש</option>
+                <option>כנס / יום עיון</option>
+                <option>השקה</option>
+                <option>אחר</option>
+              </select>
+            </div>
+            <textarea id="message" name="message" placeholder="כמה מילים על הארגון והאירוע הרצוי"></textarea>
+            <div class="actions">
+              <button class="btn btn-primary" type="submit">שליחה</button>
+              <a class="btn btn-outline" id="whatsapp-form" href="#">שליחה בוואטסאפ</a>
+              <span class="hint">בטופס: Formspree (ניתן להחליף לכל מערכת לידים). בוואטסאפ: נפתח חלון עם פרטים שמולאו.</span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p><strong>אילנית יוסף — הפקת אירועים עסקיים</strong><br/>ליווי מלא, יחס אישי ושקט נפשי. © <span id="year"></span></p>
+      <p>טל׳: <a href="tel:+972507722075">050-772-2075</a> · אימייל: <a href="mailto:ilanitbd77@gmail.com">ilanitbd77@gmail.com</a></p>
+      <p>עקבו אחרי: <a href="#">Instagram</a> · <a href="#">Facebook</a> · <a href="#">LinkedIn</a></p>
+    </div>
+  </footer>
+
+  <script>
+    // שנה נוכחית
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // החלפת מספר ווטסאפ ואיסוף מסר מהטופס
+    const WHATSAPP_NUMBER = '972507722075'; // החליפי למספר שלך בפורמט בינלאומי בלי + (לישראל: 97250XXXXXXX)
+
+    function buildWAUrl(){
+      const name = document.getElementById('name').value || '';
+      const phone = document.getElementById('phone').value || '';
+      const email = document.getElementById('email').value || '';
+      const type = document.getElementById('type').value || '';
+      const message = document.getElementById('message').value || '';
+      const text = encodeURIComponent(`היי אילנית!\nשם: ${name}\nטלפון: ${phone}\nאימייל: ${email}\nסוג אירוע: ${type}\nהודעה: ${message}`);
+      return `https://wa.me/${WHATSAPP_NUMBER}?text=${text}`;
+    }
+
+    ['whatsapp-top','whatsapp-mid','whatsapp-form'].forEach(id=>{
+      const el = document.getElementById(id);
+      if(!el) return;
+      el.addEventListener('click', function(e){
+        if(id==='whatsapp-form') e.preventDefault();
+        const url = buildWAUrl();
+        window.open(url, '_blank');
+      });
+    });
+  </script>
+</body>
+</html>
